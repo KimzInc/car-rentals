@@ -1,0 +1,16 @@
+src/
+├── components/
+│   ├── CarCard.js
+│   ├── Header.js
+│   ├── Footer.js
+│   └── FilterSection.js
+├── pages/
+│   └── HomePage.js
+├── App.js
+├── App.css
+├── index.js
+└── styles/
+    ├── main.css
+    ├── carCard.css
+    ├── header.css
+    └── footer.css
