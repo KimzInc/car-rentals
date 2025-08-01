@@ -1,0 +1,239 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Header Responsiveness */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .logo {
+    margin-bottom: 1rem;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+
+  .nav li {
+    margin: 0.5rem 0;
+  }
+
+  .auth-buttons {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .login-btn,
+  .register-btn {
+    width: 45%;
+    text-align: center;
+  }
+}
+
+/* Cars Grid */
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .cars-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Filter Section Responsiveness */
+.filter-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 480px) {
+  .filter-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Footer Responsiveness */
+@media (max-width: 600px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-section {
+    text-align: center;
+  }
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.login-btn {
+  background-color: transparent;
+  color: #333;
+  border: 1px solid #333;
+  margin-right: 0.5rem;
+}
+
+.login-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.register-btn {
+  background-color: #333;
+  color: white;
+}
+
+.register-btn:hover {
+  background-color: #555;
+}
+
+.rent-btn {
+  background-color: #4caf50;
+  color: white;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.rent-btn:hover {
+  background-color: #45a049;
+}
+
+.filter-btn {
+  background-color: #2196f3;
+  color: white;
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: auto;
+}
+
+.filter-btn:hover {
+  background-color: #0b7dda;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.car-card {
+  animation: fadeIn 0.5s ease-out forwards;
+  opacity: 0;
+}
+
+/* Delay animations for each card */
+.car-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.car-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.car-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.car-card:nth-child(4) {
+  animation-delay: 0.4s;
+}
+.car-card:nth-child(5) {
+  animation-delay: 0.5s;
+}
+.car-card:nth-child(6) {
+  animation-delay: 0.6s;
+}
+
+/* Hover effects */
+.car-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Button hover effects */
+button {
+  transition: all 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+/* Loading Spinner */
+.loading-spinner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #4caf50;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 1rem;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
