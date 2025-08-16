@@ -1,5 +1,5 @@
 import React from "react";
-import "../styles/footer.css"; // Assuming you have a CSS file for styling
+import "../styles/footer.css";
 
 export default function Footer() {
   return (
@@ -24,9 +24,9 @@ export default function Footer() {
           </ul>
         </div>
         <div className="footer-section">
-          <h4>Contact Us</h4>
-          <p>info@driveeasy.com</p>
-          <p>+254113-500-084</p>
+          <h4>Our Location</h4>
+          <p>123 Car Rental Avenue</p>
+          <p>Nairobi CBD</p>
         </div>
       </div>
       <div className="footer-bottom">

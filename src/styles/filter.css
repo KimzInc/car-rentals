@@ -1,36 +1,80 @@
+/* filter.css */
 .filter-section {
   background-color: white;
-  padding: 1.5rem;
+  padding: 1rem;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1.5rem;
 }
 
-.filter-section h2 {
-  margin-bottom: 1.5rem;
-  color: #333;
+.mobile-filter-toggle {
+  display: none;
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.filter-section form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  align-items: end;
 }
 
 .filter-group {
-  margin-bottom: 1rem;
+  margin-bottom: 0;
 }
 
 .filter-group label {
   display: block;
   margin-bottom: 0.5rem;
-  font-weight: 500;
+  font-size: 0.875rem;
   color: #555;
+  font-weight: 600;
 }
 
 .filter-group select {
   width: 100%;
-  padding: 0.75rem;
+  padding: 0.5rem;
   border: 1px solid #ddd;
   border-radius: 4px;
+  font-size: 0.875rem;
   background-color: white;
-  font-size: 1rem;
 }
 
-.filter-group select:focus {
-  outline: none;
-  border-color: #2196f3;
+.filter-btn {
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  height: fit-content;
+}
+
+.filter-btn:hover {
+  background-color: #0b7dda;
+}
+
+@media (max-width: 768px) {
+  .mobile-filter-toggle {
+    display: block;
+  }
+
+  .filter-section form {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-btn {
+    width: 100%;
+    padding: 0.75rem;
+  }
 }
